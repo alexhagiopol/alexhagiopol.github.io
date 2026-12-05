@@ -5,7 +5,7 @@ baseurl: ""
 repository: alexhagiopol/alexhagiopol.github.io
 
 author:
-  avatar: profile.jpg
+  avatar: profile.jpeg
 
 breadcrumbs: false
 words_per_minute: 160
