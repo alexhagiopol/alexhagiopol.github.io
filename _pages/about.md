@@ -17,7 +17,7 @@ I develop autonomous AI systems optimizing model accuracy and performance on [Me
 ## Experience:
 *[Meta](https://about.meta.com/realitylabs/){:target="_blank"}*
 * Staff Engineer, AI Compute Foundation (2026 - Present)
-* Staff Engineer, Machine Learning Systems (2022 - 2026)
+* Staff Engineer, Machine Learning Systems (2023 - 2025)
 * Senior Engineer, Computer Vision (2020 - 2022)
 * San Francisco Bay Area, CA & New York, NY
 * Leading autoresearch in the [Meta Training and Inference Accelerators (MTIA)](https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/){:target="_blank"} organization. Designed a deterministic framework in which agents discover and implement improvements to machine learning model accuracy and performance at scale. Carried out R&D, formed a team of engineers to design autoresearch campaigns and land the discovered impact, pitched to leadership and secured thousands of custom AI accelerators dedicated to scaling up further. 
