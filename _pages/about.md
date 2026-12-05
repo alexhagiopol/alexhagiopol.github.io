@@ -7,18 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-I develop AI technologies contributing to [Meta Training and Inference Accelerators (MTIA)](https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/){:target="_blank"}. Previously at Meta, I helped ship [Codec Avatars](https://www.meta.com/emerging-tech/codec-avatars/){:target="_blank"} and [Orion Augmented Reality Glasses](https://www.meta.com/blog/quest/orion-ar-glasses-augmented-reality/){:target="_blank"}. Before Meta, my career spanned Silicon Valley startups, Microsoft, and NASA, where I contributed to [Microsoft HoloLens](https://en.wikipedia.org/wiki/HoloLens_2){:target="_blank"} and the [NASA Mars Helicopter](https://en.wikipedia.org/wiki/Ingenuity_(helicopter)){:target="_blank"}. I like working at the intersection of math, code, and leadership.
+I develop autonomous AI systems optimizing model accuracy and performance on [Meta's Training and Inference Accelerators (MTIA)](https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/){:target="_blank"}. Earlier at Meta, I helped ship [Codec Avatars](https://www.meta.com/emerging-tech/codec-avatars/){:target="_blank"} and [Orion Augmented Reality Glasses](https://www.meta.com/blog/quest/orion-ar-glasses-augmented-reality/){:target="_blank"}. Before Meta, my career spanned Silicon Valley startups, Microsoft, and NASA, where I contributed to [Microsoft HoloLens](https://en.wikipedia.org/wiki/HoloLens_2){:target="_blank"} and the [NASA Mars Helicopter](https://en.wikipedia.org/wiki/Ingenuity_(helicopter)){:target="_blank"}. I like working at the intersection of math, code, and leadership.
 
 ## Expertise:
-* Engineering (systems design, implementation, optimization) using AI-forward approaches guided by experience in developing machine learning systems in C++, CUDA, and Python.
+* Engineering (systems design, implementation, optimization) using AI-forward approaches guided by experience developing machine learning systems in C++, CUDA, and Python.
 * Research and Development (scientific literature review, algorithm development, evaluation, technical communication, research-to-production).
 * Technical Leadership (listening and influencing, organizational roadmap development and execution, talent development). 
 
 ## Experience:
 *[Meta](https://about.meta.com/realitylabs/){:target="_blank"}*
-* Staff Engineer, Machine Learning Systems (2020 - Present)
+* Staff Engineer, AI Compute Foundation (2026 - Present)
+* Staff Engineer, Machine Learning Systems (2022 - 2026)
+* Senior Engineer, Computer Vision (2020 - 2022)
 * San Francisco Bay Area, CA & New York, NY
-* Leading autoresearch in the [Meta Training and Inference Accelerators](https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/){:target="_blank"} organization. Designed a deterministic framework in which agents autonomously discover and exploit model accuracy and performance improvement opportunities across Meta's fleet of custom AI accelerators. Carried out R&D, formed a team of engineers to design autoresearch campaigns and land the discovered impact, pitched to leadership and secured capacity on the order of thousands of machines to scale up. 
+* Leading autoresearch in the [Meta Training and Inference Accelerators (MTIA)](https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/){:target="_blank"} organization. Designed a deterministic framework in which agents discover and implement improvements to machine learning model accuracy and performance at scale. Carried out R&D, formed a team of engineers to design autoresearch campaigns and land the discovered impact, pitched to leadership and secured thousands of custom AI accelerators dedicated to scaling up further. 
 * Previously led across teams creating systems for training and inference of machine learning models underpinning products such as [Codec Avatars](https://www.meta.com/emerging-tech/codec-avatars/){:target="_blank"}, [Orion Augmented Reality Glasses](https://www.meta.com/blog/quest/orion-ar-glasses-augmented-reality/){:target="_blank"}, and [Instagram Ads Auto-Optimization](https://www.facebook.com/business/help/348328642954708){:target="_blank"}. Specialized in research-to-product/production in collaboration with pure research teams. Contributed production code and technical direction in areas such as algorithm development, systems engineering, performance optimization for CPUs and GPUs, and general software engineering.
 * Regularly delivered organization-level impact as an individual contributor and as a technical lead of >10 person engineering efforts. Examples include...
     - led a team that achieved a 90% acceleration and multi-billion dollar projected cost reduction of a machine learning model training system.
