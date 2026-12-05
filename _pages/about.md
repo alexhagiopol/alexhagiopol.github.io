@@ -15,7 +15,7 @@ I develop autonomous AI systems optimizing model accuracy and performance on [Me
 * Technical Leadership (listening and influencing, organizational roadmap development and execution, talent development). 
 
 ## Experience:
-*[Meta](https://about.meta.com/realitylabs/){:target="_blank"}*
+*[Meta](https://en.wikipedia.org/wiki/Meta_Platforms){:target="_blank"}*
 * Staff Engineer, AI Compute Foundation (2026 - Present)
 * Staff Engineer, Machine Learning Systems (2023 - 2025)
 * Senior Engineer, Computer Vision (2020 - 2022)
@@ -27,14 +27,14 @@ I develop autonomous AI systems optimizing model accuracy and performance on [Me
     - landed an 800X acceleration of algorithm research infrastructure that unblocked a 200-person R&D organization from shipping a product.
     - created the software engineering, design, and testing standards used by multiple 100-person engineering organizations at Meta which included individually mentoring dozens of senior engineers.
 
-*[Microsoft](https://www.microsoft.com/en-us/hololens){:target="_blank"}*
+*[Microsoft](https://en.wikipedia.org/wiki/Microsoft){:target="_blank"}*
 * Engineer, AI Perception and Mixed Reality (2017 - 2019)
 * San Francisco Bay Area, CA
 * Developed scientific research into features for [HoloLens 2](https://en.wikipedia.org/wiki/HoloLens_2). Contributed production code in modern C++, CUDA, and Python. Contributed machine learning and classical computer vision algorithm development and optimization for GPUs.
 * Designed and implemented a machine learning system for high-precision human segmentation based on research in statistical learning and deep learning. Advanced the group’s state-of-the-art in the problem domain and published a
 granted patent, [US10902608B2 Segmentation for Holographic Images](https://patents.google.com/patent/US10902608B2){:target="_blank"}.
 
-*[DroneDeploy](https://www.dronedeploy.com){:target="_blank"}* ([acquired](https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite){:target="_blank"} by Procore Technologies)
+*DroneDeploy* ([acquired](https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite){:target="_blank"} by Procore Technologies)
 * Engineer, Computer Vision (2016 - 2017)
 * San Francisco Bay Area, CA
 * Founded the company's computer vision group as the 14th employee.
