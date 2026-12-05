@@ -70,5 +70,5 @@ granted patent, [US10902608B2 Segmentation for Holographic Images](https://paten
 
 ## Contact
 
-* Email: recruit.alex.h@icloud.com
+* Email: hello.alex.h@icloud.com
 * [LinkedIn](https://linkedin.com/in/alexhagiopol){:target="_blank"}
