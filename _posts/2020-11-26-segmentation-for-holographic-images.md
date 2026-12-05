@@ -46,7 +46,7 @@ pixels are very similar to the RGB intensities of the target volume.
 
 Figure 3 describes the approach proposed in this patent: combining (1) foreground-background subtraction,
 (2) neural network based semantic segmentation, and (3) statistical learning based postprocessing to produce 
-highly refined silouettes for volumetric reconstruction.
+highly refined silhouettes for volumetric reconstruction.
 ![fig3](/content/patent_fig_3.png)
 
 Figure 5 outlines the algorithm pipeline proposed in this patent in text form:
