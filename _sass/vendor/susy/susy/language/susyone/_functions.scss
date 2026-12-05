@@ -163,7 +163,7 @@ $rem-with-px-fallback               : true !default;
 // Accept a list including column-count and (optional) position.
 // Return either the column count or the position alone.
 //
-//  $columns  : the list to split and interprate.
+//  $columns  : the list to split and interpret.
 //  $request  : The value to return, either 'columns' or 'position'.
 @function split-columns-value(
   $columns,

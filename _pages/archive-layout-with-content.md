@@ -51,7 +51,7 @@ Startup
 :   A startup company or startup is a company or temporary organization designed to search for a repeatable and scalable business model.
 
 #dowork
-:   Coined by Rob Dyrdek and his personal body guard Christopher "Big Black" Boykins, "Do Work" works as a self motivator, to motivating your friends.
+:   Coined by Rob Dyrdek and his personal bodyguard Christopher "Big Black" Boykins, "Do Work" works as a self-motivator, to motivating your friends.
 
 Do It Live
 :   I'll let Bill O'Reilly [explain](https://www.youtube.com/watch?v=O_HyZ5aW76c "We'll Do It Live") this one.
@@ -88,7 +88,7 @@ Do It Live
 
 ## Buttons
 
-Make any link standout more when applying the `.btn` class.
+Make any link stand out more when applying the `.btn` class.
 
 ## Notices
 
@@ -105,7 +105,7 @@ Make any link standout more when applying the `.btn` class.
 
 ### Anchor Tag (aka. Link)
 
-This is an example of a [link](http://github.com "Github").
+This is an example of a [link](http://github.com "GitHub").
 
 ### Abbreviation Tag
 
@@ -123,7 +123,7 @@ You will learn later on in these tests that `word-wrap: break-word;` will be you
 
 ### Strike Tag
 
-This tag will let you <strike>strikeout text</strike>.
+This tag will let you <strike>strike out text</strike>.
 
 ### Emphasize Tag
 

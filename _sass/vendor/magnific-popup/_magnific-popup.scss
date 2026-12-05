@@ -8,7 +8,7 @@
 //
 // 1. Default Settings
 // 2. General styles
-//    - Transluscent overlay
+//    - Translucent overlay
 //    - Containers, wrappers
 //    - Cursors
 //    - Helper classes
@@ -74,7 +74,7 @@ $mfp-use-visuallyhidden:              false !default; // Hide content from brows
 // 2. General styles
 ////////////////////////
 
-// Transluscent overlay
+// Translucent overlay
 .mfp-bg {
   top: 0;
   left: 0;
@@ -100,7 +100,7 @@ $mfp-use-visuallyhidden:              false !default; // Hide content from brows
   z-index: $mfp-z-index-base + 3;
   position: fixed;
   outline: none !important;
-  -webkit-backface-visibility: hidden; // fixes webkit bug that can cause "false" scrollbar
+  -webkit-backface-visibility: hidden; // fixes WebKit bug that can cause "false" scrollbar
 }
 
 // Root container
@@ -621,7 +621,7 @@ button {
 
 
 // IE7 support
-// Styles that make popup look nicier in old IE
+// Styles that make popup look nicer in old IE
 @if $mfp-IE7support {
   .mfp-ie7 {
     .mfp-img {

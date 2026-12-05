@@ -531,7 +531,7 @@
 			};
 
 			if (layer._icon && this._map.getBounds().contains(layer.getLatLng())) {
-				//Layer is visible ond on screen, immediate return
+				//Layer is visible and on screen, immediate return
 				callback();
 			} else if (layer.__parent._zoom < this._map.getZoom()) {
 				//Layer should be visible at this zoom level. It must not be on screen so just pan over to it
@@ -1310,7 +1310,7 @@
 		//Force a browser layout of stuff in the map
 		// Should apply the current opacity and location to all elements so we can update them again for an animation
 		_forceLayout: function () {
-			//In my testing this works, infact offsetWidth of any element seems to work.
+			//In my testing this works, in fact offsetWidth of any element seems to work.
 			//Could loop all this._layers and do this for each _icon if it stops working
 
 			L.Util.falseFn(document.body.offsetWidth);
@@ -1408,7 +1408,7 @@
 			}
 		},
 
-		//Cludge for Icon, we pretend to be an icon for performance
+		//Kludge for Icon, we pretend to be an icon for performance
 		createIcon: function () {
 			if (this._iconNeedsUpdate) {
 				this._iconObj = this._group.options.iconCreateFunction(this);
@@ -1684,7 +1684,7 @@
 		},
 
 		//Run the given functions recursively to this and child clusters
-		// boundsToApplyTo: a L.LatLngBounds representing the bounds of what clusters to recurse in to
+		// boundsToApplyTo: a L.LatLngBounds representing the bounds of what clusters to recurse into
 		// zoomLevelToStart: zoom level to start running functions (inclusive)
 		// zoomLevelToStop: zoom level to stop running functions (inclusive)
 		// runAtEveryLevel: function that takes an L.MarkerCluster as an argument that should be applied on every level
@@ -2437,9 +2437,9 @@
 
 			if (!L.Browser.touch) {
 				this._map.getRenderer(this);
-				//Needs to happen in the pageload, not after, or animations don't work in webkit
+				//Needs to happen in the page load, not after, or animations don't work in WebKit
 				//  http://stackoverflow.com/questions/8455200/svg-animate-with-dynamically-added-elements
-				//Disable on touch browsers as the animation messes up on a touch zoom and isn't very noticable
+				//Disable on touch browsers as the animation messes up on a touch zoom and isn't very noticeable
 			}
 		},
 

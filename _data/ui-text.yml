@@ -180,7 +180,7 @@ tr: &DEFAULT_TR
 tr-TR:
   <<: *DEFAULT_TR
 
-# Brazilian Portguese
+# Brazilian Portuguese
 # -----------------
 pt: &DEFAULT_PT
   page                       : "Página"
@@ -207,7 +207,7 @@ pt: &DEFAULT_PT
   website_label              : "Site"
   email_label                : "E-mail"
   recent_posts               : "Postagens recentes"
-  undefined_wpm              : "Parâmetro indefinido em word_per_minute no _config.yml"
+  undefined_wpm              : "Parâmetro indefinido em words_per_minute no _config.yml"
   comment_form_info          : "Seu endereço de e-mail não será publicado. Campos obrigatórios são marcados"
   comment_form_comment_label : "Comentário"
   comment_form_md_info       : "Markdown é suportado"
