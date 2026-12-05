@@ -50,7 +50,7 @@ granted patent, [US10902608B2 Segmentation for Holographic Images](https://paten
 * Atlanta, GA
 * Carried out academic research in computer vision and contributed to [GTSAM](https://gtsam.org/), a popular open source C++ library that implements sensor fusion for robotics and computer vision applications.
 
-## Education
+## Education:
 *[Georgia Institute of Technology](https://www.cc.gatech.edu){:target="_blank"}*
 * Atlanta, GA
 
@@ -68,7 +68,7 @@ granted patent, [US10902608B2 Segmentation for Holographic Images](https://paten
 * Vice President of Tau Beta Pi
 * Studied Linear Algebra, Calculus, Statistics, Numerical Methods, Data Structures, Algorithm Design & Analysis, and Robotics.
 
-## Contact
+## Contact:
 
 * Email: hello.alex.h@icloud.com
 * [LinkedIn](https://linkedin.com/in/alexhagiopol){:target="_blank"}
