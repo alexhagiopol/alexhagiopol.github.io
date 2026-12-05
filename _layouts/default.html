@@ -3,6 +3,7 @@ layout: compress
 ---
 
 {% include base_path %}
+{% assign show_footer = site.author.github | default: site.author.bitbucket %}
 
 <!doctype html>
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
@@ -11,18 +12,20 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if show_footer %} class="has-footer"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
     {{ content }}
 
-    <div class="page__footer">
-      <footer>
-        {% include footer.html %}
-      </footer>
-    </div>
+    {% if show_footer %}
+      <div class="page__footer">
+        <footer>
+          {% include footer.html %}
+        </footer>
+      </div>
+    {% endif %}
 
     {% include scripts.html %}
 

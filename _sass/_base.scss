@@ -10,10 +10,13 @@ html {
 body {
   margin: 0;
   padding: $masthead-height 0 0;
-  padding-bottom: 9em;
   color: $text-color;
   font-family: $global-font-family;
   line-height: 1.5;
+
+  &.has-footer {
+    padding-bottom: 9em;
+  }
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
