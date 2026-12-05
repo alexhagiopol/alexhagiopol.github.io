@@ -16,9 +16,9 @@
   font-family: $global-font-family;
   font-size: $type-size-6 !important;
   text-indent: initial; /* override*/
-  background-color: mix(#fff, $notice-color, 90%);
+  background-color: mix($notice-color, $surface-color, 10%);
   border-radius: $border-radius;
-  box-shadow: 0 1px 1px rgba($notice-color, 0.25);
+  box-shadow: inset 3px 0 $notice-color;
 
   h4 {
     margin-top: 0 !important; /* override*/
@@ -43,16 +43,8 @@
     padding-top: 0;
   }
 
-  a {
-    color: $notice-color;
-
-    &:hover {
-      color: mix(#000, $notice-color, 40%);
-    }
-  }
-
   code {
-    background-color: mix(#fff, $notice-color, 95%)
+    background-color: $background-color;
   }
 
   ul {

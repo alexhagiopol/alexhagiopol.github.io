@@ -17,7 +17,7 @@ I accelerate [an existing Python codebase](https://github.com/alexhagiopol/gmm){
 ## Initial Execution:
 The [Python codebase](https://github.com/alexhagiopol/gmm){:target="_blank"} we want to accelerate is an estimator for Gaussian Mixture Models (GMM). I'm interested most in the heart of the algorithm itself. The visualization system is useful for research purposes, but for production purposes it does not need to run. For that reason, I start by running the following command line which disables visualization and executes only the mathematical implementation of the estimator:
 
-```
+```bash
 time python3 gmm_segmentation.py --first-image=example_data/church.jpg --components=3 --iterations=8 --visualization=0 --precompiled-num-threads=0
 ```
 
@@ -60,7 +60,7 @@ To compile the C++ code, the [`CMakeLists.txt`](https://github.com/alexhagiopol/
 
 With a C++ equivalent of the hottest function implemented, we give it one thread and do a second profiling run to compare against the pure Python version:
 
-```
+```bash
 time python3 gmm_segmentation.py --first-image=example_data/church.jpg --components=3 --iterations=8 --visualization=0 --precompiled-num-threads=1
 ```
 

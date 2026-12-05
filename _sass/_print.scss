@@ -7,6 +7,32 @@
    ========================================================================== */
 
 @media print {
+  html {
+    background-color: #fff;
+    color-scheme: light;
+  }
+
+  body,
+  figcaption,
+  .page__meta,
+  .archive__subtitle,
+  .highlight,
+  .highlight [class] {
+    color: #222;
+  }
+
+  a,
+  a:visited {
+    color: #004a79;
+  }
+
+  code,
+  div.highlighter-rouge,
+  figure.highlight,
+  thead {
+    background-color: #f5f5f5;
+  }
+
   .masthead,
   .toc,
   .page__share,

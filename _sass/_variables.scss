@@ -55,24 +55,26 @@ $sidebar-link-max-width     : 250px;
    Colors
    ========================================================================== */
 
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+/* Ghostty Dark Modern, with the terminal's custom background */
+$background-color           : #191a1b;
+$surface-color              : #272727;
+$text-color                 : #ccc;
+$muted-text-color           : mix($text-color, $surface-color, 75%);
+$border-color               : #5d5d5d;
+$selection-background       : #3a3d41;
+$selection-foreground       : #e0e0e0;
+$code-background-color      : $surface-color;
 
-$body-color                 : #fff;
-$background-color           : #fff;
-$code-background-color      : #fafafa;
-$code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$gray                       : $muted-text-color;
+$light-gray                 : mix($text-color, $surface-color, 50%);
+$lighter-gray               : $surface-color;
 
-$primary-color              : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
-$danger-color               : #ee5f5b;
-$info-color                 : #52adc8;
+$primary-color              : #0078d4;
+$success-color              : #23d18b;
+$warning-color              : #f5f543;
+$danger-color               : #f74949;
+$info-color                 : #29b8db;
+$magenta-color              : #d670d6;
 
 /* brands */
 $behance-color              : #1769FF;
@@ -103,10 +105,10 @@ $xing-color                 : #006567;
 
 /* links */
 $link-color                 : $info-color;
-$link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color-hover           : lighten($link-color, 15%);
+$link-color-visited         : $magenta-color;
+$masthead-link-color        : $link-color;
+$masthead-link-color-hover  : $link-color-hover;
 
 
 /*
