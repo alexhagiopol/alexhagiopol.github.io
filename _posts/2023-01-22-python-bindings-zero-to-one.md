@@ -98,7 +98,7 @@ Let's see what happens when we let the 32-core & 64-thread AMD 3975WX CPU stretc
 6. Single Python thread calling 32-thread C++ function: **15.8s**
 7. Single Python thread calling 64-thread C++ function: **15.5s**
 
-The results are quite encouraging: by parallelizing only a single function with intra-process concurrency, we've yielded a close to 3X acceleration of the entire program. Looking at the profiler ranking for the 64-thread run, we see that the C++ function is so fast that's it's no longer top-ranked indicating that we would want to optimize other parts of the system next:
+The results are quite encouraging: by parallelizing only a single function with intra-process concurrency, we've yielded a close to 3X acceleration of the entire program. Looking at the profiler ranking for the 64-thread run, we see that the C++ function is so fast that it's no longer top-ranked indicating that we would want to optimize other parts of the system next:
 
 ```
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
